@@ -19,7 +19,7 @@ A reproducible workflow to understand the genomic epidemiology of the largest co
 * **[MDx-ANALYTICS](https://github.com/sulayman-sowe/MDx-ANALYTICS)**
 An analytics pipelines for molecular diagnostics data processing and analyses.
 
-* **[Saureus-Carriage-Invasive-association]([https://github.com/sulayman-sowe/Saureus-Carriage-Invasive-association])**
+* **[Saureus-Carriage-Invasive-association](https://github.com/sulayman-sowe/Saureus-Carriage-Invasive-association)**
   An analyses workflow to understand the dynamics of bacterial carriage and invasive disease in the same patient.
 
 * **[S-aureus-Data-Wrangling](https://github.com/sulayman-sowe/S-aureus-Data-Wrangling)**
