@@ -4,7 +4,7 @@
 
 Bioinformatician and computational biologist with a BSc (Hons) in Biomedical Science and Computer Science coursework, using R to clean, integrate, analyse and visualise biological and clinical datasets.
 
-*  **Research Focus:** Pathogen genomics and clinical assay automation.
+*  **Research Focus:** Bacterial Genomics and Infectious Diseases.
 *  **Data Ecosystems:** Descriptive and inferential statistical analysis, genomic data curation, clinical metadata harmonisation and reproducible analytical workflow .
 * **Core Stack:** R (Tidyverse, Bioconductor), Python, Bash, Git/GitHub.
 
