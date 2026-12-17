@@ -1,32 +1,36 @@
 # Sulayman Sowe 
 
-# Computational Biologist | Bioinformatician | Microbial Genomics
+# Statistical Analyst | Computational Biologist | Bioinformatician
 
-I use computational analyses to bridge the gap between genomic research and biological insights. 
-My work focuses on pipeline optimization, data wrangling, and statistical modelling. 
+Bioinformatician and computational biologist with a BSc (Hons) in Biomedical Science and Computer Science coursework, using R to clean, integrate, analyse and visualise biological and clinical datasets.
 
 *  **Research Focus:** Pathogen genomics and clinical assay automation.
-*  **Data Ecosystems:** Expert in wrangling Oxford Nanopore (Epi2me) extractions and automated DNA extraction platforms (Tecan/Qiasymphony workflows).
+*  **Data Ecosystems:** Descriptive and inferential statistical analysis, genomic data curation, clinical metadata harmonisation and reproducible analytical workflow .
 * **Core Stack:** R (Tidyverse, Bioconductor), Python, Bash, Git/GitHub.
 
 ###  Featured Projects
 
 * **[Epi2me-Data-Extraction](https://github.com/sulayman-sowe/Epi2me-Data-Extraction)**
 Automated extraction scripts designed to parse and structure output data from Oxford Nanopore's EPI2ME workflows.
+
+* **[Saureus-Project-Analyses-GAM-MRCG](https://github.com/sulayman-sowe/Saureus-Project-Analyses-GAM-MRCG)**
+A reproducible workflow to understand the genomic epidemiology of the largest collection of _S.aureus_ isolates in The Gambia and in Africa at large.
+
 * **[MDx-ANALYTICS](https://github.com/sulayman-sowe/MDx-ANALYTICS)**
-Custom analytics pipelines for molecular diagnostics data processing, optimization, and assay interpretation.
-* **[Klebsiella-Diversity-Project](https://github.com/sulayman-sowe/Klebsiella-Diversity-Project)**
-A data wrangling pipiline for _K. pneumonia_ to visualize its strain diversity, antimicrobial resistance profiles 
+An analytics pipelines for molecular diagnostics data processing and analyses.
+
+* **[Saureus-Carriage-Invasive-association]([https://github.com/sulayman-sowe/Saureus-Carriage-Invasive-association])**
+  An analyses workflow to understand the dynamics of bacterial carriage and invasive disease in the same patient.
+
 * **[S-aureus-Data-Wrangling](https://github.com/sulayman-sowe/S-aureus-Data-Wrangling)**
-A comprehensive data wrangling pipeline to thoroughly process and merge raw pathogen sequencing data and meta data into a master sheet. 
-* **[SAUREUS-MANUSCRIPT_01-FIGURES](https://github.com/sulayman-sowe/SAUREUS-MANUSCRIPT_01-FIGURES)**
-A fully reproducible workflow generating figures and Tables directly from processed biological datasets.
+A data wrangling pipeline to process and merge raw bacterial sequencing data and meta data into a master sheet.
+
 
 ### Technical Competence
 
 
 ****Languages****
-R, Python, Bash Scripting, HTML/CSS
+R, Bash Scripting, git, python
 ****Data Analytics****
 Tidyverse (dplyr, ggplot2), Pandas, NumPy
 ****Bioinformatics****
