@@ -20,7 +20,7 @@ A reproducible workflow to understand the genomic epidemiology of the largest co
 An analytics pipelines for molecular diagnostics data processing and analyses.
 
 * **[Saureus-Carriage-Invasive-association](https://github.com/sulayman-sowe/Saureus-Carriage-Invasive-association)**
-  An analyses workflow to understand the dynamics of bacterial carriage and invasive disease in the same patient.
+  An analyses workflow to understand the dynamics of bacterial carriage and invasive disease in the same patient using a genomic approach.
 
 * **[S-aureus-Data-Wrangling](https://github.com/sulayman-sowe/S-aureus-Data-Wrangling)**
 A data wrangling pipeline to process and merge raw bacterial sequencing data and meta data into a master sheet.
